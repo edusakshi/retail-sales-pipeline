@@ -1,0 +1,33 @@
+{
+  "name": "pl_copy_raw",
+  "properties": {
+    "parameters": {
+      "files": { "type": "array", "defaultValue": ["customers.csv", "products.csv", "orders.csv"] }
+    },
+    "activities": [
+      {
+        "name": "ForEachFile",
+        "type": "ForEach",
+        "typeProperties": {
+          "items": { "value": "@pipeline().parameters.files", "type": "Expression" },
+          "activities": [
+            {
+              "name": "CopyToRaw",
+              "type": "Copy",
+              "policy": { "retry": 2, "retryIntervalInSeconds": 60 },
+              "inputs": [{ "referenceName": "ds_source_csv", "type": "DatasetReference",
+                           "parameters": { "fileName": "@item()" } }],
+              "outputs": [{ "referenceName": "ds_sink_csv", "type": "DatasetReference",
+                            "parameters": { "fileName": "@item()" } }],
+              "typeProperties": {
+                "source": { "type": "DelimitedTextSource" },
+                "sink": { "type": "DelimitedTextSink",
+                          "formatSettings": { "type": "DelimitedTextWriteSettings", "fileExtension": ".csv" } }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

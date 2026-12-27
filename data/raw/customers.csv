@@ -1,0 +1,201 @@
+customer_id,customer_name,city
+C0001,Customer 1,Jaipur
+C0002,Customer 2,Mumbai
+C0003,Customer 3,Delhi
+C0004,Customer 4,Delhi
+C0005,Customer 5,  jaipur 
+C0006,Customer 6,  mumbai 
+C0007,Customer 7,Bengaluru
+C0008,Customer 8,Mumbai
+C0009,Customer 9,Delhi
+C0010,Customer 10,  dehradun 
+C0011,Customer 11,  mumbai 
+C0012,Customer 12,  delhi 
+C0013,Customer 13,Bengaluru
+C0014,Customer 14,  bengaluru 
+C0015,Customer 15,Pune
+C0016,Customer 16,DELHI
+C0017,Customer 17,Pune
+C0018,Customer 18,Delhi
+C0019,Customer 19,Pune
+C0020,Customer 20,MUMBAI
+C0021,Customer 21,Mumbai
+C0022,Customer 22,  pune 
+C0023,Customer 23,Pune
+C0024,Customer 24,JAIPUR
+C0025,Customer 25,Dehradun
+C0026,Customer 26,Bengaluru
+C0027,Customer 27,Dehradun
+C0028,Customer 28,  jaipur 
+C0029,Customer 29,  pune 
+C0030,Customer 30,Delhi
+C0031,Customer 31,Mumbai
+C0032,Customer 32,Pune
+C0033,Customer 33,Delhi
+C0034,Customer 34,Bengaluru
+C0035,Customer 35,Bengaluru
+C0036,Customer 36,Delhi
+C0037,Customer 37,Pune
+C0038,Customer 38,Jaipur
+C0039,Customer 39,Jaipur
+C0040,Customer 40,Dehradun
+C0041,Customer 41,Dehradun
+C0042,Customer 42,DELHI
+C0043,Customer 43,Bengaluru
+C0044,Customer 44,  jaipur 
+C0045,Customer 45,Delhi
+C0046,Customer 46,Mumbai
+C0047,Customer 47,Mumbai
+C0048,Customer 48,Bengaluru
+C0049,Customer 49,Mumbai
+C0050,Customer 50,Dehradun
+C0051,Customer 51,DELHI
+C0052,Customer 52,BENGALURU
+C0053,Customer 53,Delhi
+C0054,Customer 54,Delhi
+C0055,Customer 55,  jaipur 
+C0056,Customer 56,Dehradun
+C0057,Customer 57,  jaipur 
+C0058,Customer 58,  bengaluru 
+C0059,Customer 59,Bengaluru
+C0060,Customer 60,Delhi
+C0061,Customer 61,DEHRADUN
+C0062,Customer 62,Mumbai
+C0063,Customer 63,Mumbai
+C0064,Customer 64,Jaipur
+C0065,Customer 65,JAIPUR
+C0066,Customer 66,Dehradun
+C0067,Customer 67,BENGALURU
+C0068,Customer 68,DEHRADUN
+C0069,Customer 69,Dehradun
+C0070,Customer 70,Dehradun
+C0071,Customer 71,Jaipur
+C0072,Customer 72,  jaipur 
+C0073,Customer 73,Pune
+C0074,Customer 74,Mumbai
+C0075,Customer 75,Bengaluru
+C0076,Customer 76,Bengaluru
+C0077,Customer 77,Jaipur
+C0078,Customer 78,Dehradun
+C0079,Customer 79,Dehradun
+C0080,Customer 80,Jaipur
+C0081,Customer 81,  jaipur 
+C0082,Customer 82,Dehradun
+C0083,Customer 83,Delhi
+C0084,Customer 84,  delhi 
+C0085,Customer 85,Dehradun
+C0086,Customer 86,Dehradun
+C0087,Customer 87,Bengaluru
+C0088,Customer 88,Mumbai
+C0089,Customer 89,Pune
+C0090,Customer 90,Mumbai
+C0091,Customer 91,Dehradun
+C0092,Customer 92,MUMBAI
+C0093,Customer 93,  mumbai 
+C0094,Customer 94,Delhi
+C0095,Customer 95,JAIPUR
+C0096,Customer 96,Dehradun
+C0097,Customer 97,  pune 
+C0098,Customer 98,DEHRADUN
+C0099,Customer 99,  delhi 
+C0100,Customer 100,Jaipur
+C0101,Customer 101,Jaipur
+C0102,Customer 102,Bengaluru
+C0103,Customer 103,  bengaluru 
+C0104,Customer 104,Bengaluru
+C0105,Customer 105,Delhi
+C0106,Customer 106,Mumbai
+C0107,Customer 107,  mumbai 
+C0108,Customer 108,Dehradun
+C0109,Customer 109,Dehradun
+C0110,Customer 110,Mumbai
+C0111,Customer 111,Jaipur
+C0112,Customer 112,Delhi
+C0113,Customer 113,Mumbai
+C0114,Customer 114,  mumbai 
+C0115,Customer 115,Delhi
+C0116,Customer 116,JAIPUR
+C0117,Customer 117,  delhi 
+C0118,Customer 118,  delhi 
+C0119,Customer 119,DEHRADUN
+C0120,Customer 120,DELHI
+C0121,Customer 121,Bengaluru
+C0122,Customer 122,Mumbai
+C0123,Customer 123,JAIPUR
+C0124,Customer 124,PUNE
+C0125,Customer 125,BENGALURU
+C0126,Customer 126,Jaipur
+C0127,Customer 127,Jaipur
+C0128,Customer 128,MUMBAI
+C0129,Customer 129,Jaipur
+C0130,Customer 130,Mumbai
+C0131,Customer 131,Delhi
+C0132,Customer 132,DEHRADUN
+C0133,Customer 133,DELHI
+C0134,Customer 134,Delhi
+C0135,Customer 135,Bengaluru
+C0136,Customer 136,MUMBAI
+C0137,Customer 137,Dehradun
+C0138,Customer 138,  mumbai 
+C0139,Customer 139,Mumbai
+C0140,Customer 140,Delhi
+C0141,Customer 141,BENGALURU
+C0142,Customer 142,Bengaluru
+C0143,Customer 143,Bengaluru
+C0144,Customer 144,DELHI
+C0145,Customer 145,MUMBAI
+C0146,Customer 146,PUNE
+C0147,Customer 147,PUNE
+C0148,Customer 148,  jaipur 
+C0149,Customer 149,JAIPUR
+C0150,Customer 150,Delhi
+C0151,Customer 151,Pune
+C0152,Customer 152,  mumbai 
+C0153,Customer 153,  jaipur 
+C0154,Customer 154,Mumbai
+C0155,Customer 155,Mumbai
+C0156,Customer 156,DEHRADUN
+C0157,Customer 157,  dehradun 
+C0158,Customer 158,Delhi
+C0159,Customer 159,Dehradun
+C0160,Customer 160,Delhi
+C0161,Customer 161,Dehradun
+C0162,Customer 162,Jaipur
+C0163,Customer 163,Bengaluru
+C0164,Customer 164,Dehradun
+C0165,Customer 165,  dehradun 
+C0166,Customer 166,  mumbai 
+C0167,Customer 167,MUMBAI
+C0168,Customer 168,  jaipur 
+C0169,Customer 169,  dehradun 
+C0170,Customer 170,Pune
+C0171,Customer 171,Delhi
+C0172,Customer 172,Delhi
+C0173,Customer 173,Bengaluru
+C0174,Customer 174,Jaipur
+C0175,Customer 175,Bengaluru
+C0176,Customer 176,Mumbai
+C0177,Customer 177,  bengaluru 
+C0178,Customer 178,Dehradun
+C0179,Customer 179,  mumbai 
+C0180,Customer 180,  delhi 
+C0181,Customer 181,Pune
+C0182,Customer 182,Pune
+C0183,Customer 183,Delhi
+C0184,Customer 184,Pune
+C0185,Customer 185,  bengaluru 
+C0186,Customer 186,Jaipur
+C0187,Customer 187,  dehradun 
+C0188,Customer 188,  mumbai 
+C0189,Customer 189,Pune
+C0190,Customer 190,Delhi
+C0191,Customer 191,Mumbai
+C0192,Customer 192,  jaipur 
+C0193,Customer 193,Delhi
+C0194,Customer 194,  pune 
+C0195,Customer 195,Delhi
+C0196,Customer 196,Delhi
+C0197,Customer 197,DEHRADUN
+C0198,Customer 198,Pune
+C0199,Customer 199,MUMBAI
+C0200,Customer 200,Pune

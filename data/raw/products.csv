@@ -1,0 +1,10 @@
+product_id,product_name,category,unit_price
+P001,Shampoo,Personal Care,250
+P002,Soap,Personal Care,45
+P003,Toothpaste,Personal Care,90
+P004,Face Wash,Personal Care,180
+P005,Detergent,Home Care,320
+P006,Dish Liquid,Home Care,110
+P007,Floor Cleaner,Home Care,150
+P008,Diapers,Baby Care,699
+P009,Baby Wipes,Baby Care,199
